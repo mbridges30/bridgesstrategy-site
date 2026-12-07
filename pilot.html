@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pick a project, know your hours: a skilled volunteering pilot for Canadian nonprofits</title>
+<title>Skilled volunteering, without the hidden workload: a pilot for Canadian nonprofits</title>
 <meta name="description" content="Pro bono AI projects for small Canadian nonprofits, January to February 2027. Pick a ready-made project, share your website, and know your time commitment before you start.">
 <link rel="canonical" href="https://bridgesstrategy.com/pilot">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bridgesstrategy.com/pilot">
-<meta property="og:title" content="Pick a project. Know your hours before you start.">
+<meta property="og:title" content="Skilled volunteering, without the hidden workload">
 <meta property="og:description" content="A skilled volunteering pilot for small Canadian nonprofits: three pro bono AI projects, each with your time stated up front.">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -100,6 +100,48 @@ section > h2{margin-top:6px}
 .box ul{margin:10px 0 0;padding-left:20px}
 .box li{margin-top:4px}
 .vol-box{border-left:5px solid var(--vol)}
+.thesis{margin:18px 0 0;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ink);border-radius:12px;padding:22px 26px;font-size:19px;max-width:52em}
+.thesis footer{margin:12px 0 0;padding:0;border:0;font-size:15px;color:var(--muted)}
+.life{margin-top:22px;display:grid;gap:8px}
+.life-head,.life-row{display:grid;grid-template-columns:130px repeat(5,minmax(0,1fr));gap:8px}
+.life-head span{font-family:var(--display);font-weight:700;font-size:17px;padding:0 4px}
+.life-row .rh{font-family:var(--display);font-weight:700;font-size:16px;align-self:center}
+.life-row span[role=cell]{border-radius:10px;padding:12px;font-size:14.5px;line-height:1.4}
+.life-row span[role=cell] b{display:none}
+.life-row.ai span[role=cell]{background:var(--ink);color:var(--bg);min-height:96px}
+.life-row.np .rh{color:var(--np)}
+.life-row.np span[role=cell]{background:var(--surface);border:2px solid var(--np)}
+.life-row.np span.none{border-style:dashed;color:var(--muted)}
+.life-row.vol .rh{color:var(--vol)}
+.life-row.vol span[role=cell]{background:var(--surface);border:2px solid var(--vol)}
+@media (max-width:860px){
+  .life-head{display:none}
+  .life-head,.life-row{grid-template-columns:minmax(0,1fr)}
+  .life-row{margin-top:10px}
+  .life-row span[role=cell] b{display:block;font-family:var(--display);font-size:15px;margin-bottom:2px}
+  .life-row.ai span[role=cell]{min-height:0}
+}
+.demo{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;max-width:760px}
+.demo-steps{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.demo-steps li{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--sunk);color:var(--muted);cursor:pointer}
+.demo-steps li.on{background:var(--np);color:var(--surface)}
+.demo-panel h3{margin:6px 0 14px}
+.fld{display:block;font-size:14px;color:var(--muted);margin-bottom:12px}
+.fld input,.fld select{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.demo .go{border:0;cursor:pointer;font-size:16px;padding:11px 18px}
+.demo .row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:16px}
+.sum{display:grid;grid-template-columns:minmax(120px,170px) 1fr;gap:8px 16px;margin:0}
+@media (max-width:560px){.sum{grid-template-columns:minmax(0,1fr);gap:2px}.sum dd{margin-bottom:8px}}
+.sum dt{color:var(--muted);font-size:14px}
+.sum dd{margin:0}
+.tag{font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;background:var(--sunk);color:var(--muted);padding:3px 8px;border-radius:6px;vertical-align:middle}
+.drop{border:2px dashed var(--line);border-radius:10px;padding:16px}
+.file{font-weight:500;margin-bottom:6px}
+.file::before{content:"\1F4C4\FE0E  ";color:var(--muted)}
+.small{font-size:14px}
+.timer{margin-top:14px;font-size:14px;color:var(--np);font-weight:600}
+.done{margin-top:16px;font-weight:600;color:var(--np)}
+.demo .link.restart{background:none;border:0;cursor:pointer;font:inherit;text-decoration:underline;padding:10px 0 0}
 .contact{margin-top:48px}
 footer{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 </style>
@@ -109,23 +151,110 @@ footer{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-si
   <p class="top"><a href="/">Bridges Strategy</a> &middot; <a href="/volunteering-concept">The bigger idea</a></p>
 
   <div class="hero">
-    <p class="label">A skilled volunteering pilot &middot; January to February 2027</p>
-    <h1 style="margin-top:10px">Pick a project. Know your hours before you start.</h1>
-    <p class="lead">Skilled volunteering, set up for small Canadian nonprofits. Choose a ready-made AI project, share your website, and see exactly how much of your time it needs. The volunteer does the preparation, runs the meetings and writes everything up.</p>
+    <p class="label">A skilled volunteering pilot for Canadian nonprofits &middot; January to February 2027</p>
+    <h1 style="margin-top:10px">Skilled volunteering, without the hidden workload</h1>
+    <p class="lead">A skilled volunteer can save a small nonprofit weeks of work. But scoping the project, briefing the volunteer, keeping it on track and reporting at the end can cost the nonprofit nearly as much time as it saves. Templates and AI can carry that load for both sides.</p>
     <div class="actions">
-      <a class="go" href="#projects">See the three projects</a>
+      <a class="go" href="#demo">See it work</a>
+      <a class="go alt" href="#projects">Pick a project</a>
       <a class="link" href="#volunteers">I&rsquo;m a skilled volunteer</a>
     </div>
   </div>
 
-  <section aria-labelledby="h-diff">
-    <p class="label">What&rsquo;s different</p>
-    <h2 id="h-diff">Most of what a volunteer costs you happens before the work starts</h2>
-    <p class="intro">Working out what to ask for, writing a brief, finding someone and bringing them up to speed. For a small team that can take more time than the project saves. So this pilot takes that part away.</p>
-    <div class="diff">
-      <div><span class="n">1</span><h3>Pick, don&rsquo;t write a brief</h3><p>Each project is a fixed template with set deliverables, a finish date and what&rsquo;s not included. You choose one. Not sure which? Start with the one-hour conversation.</p></div>
-      <div><span class="n">2</span><h3>Almost no onboarding</h3><p>Share your website. The volunteer drafts a short summary of your organisation for you to check, and you add any documents you like. The first meeting covers only what&rsquo;s still missing.</p></div>
-      <div><span class="n">3</span><h3>Your hours, stated up front</h3><p>Every project says how much of your time it takes, and the volunteer tracks it against that number. You make decisions. They do the rest.</p></div>
+  <section aria-labelledby="h-idea">
+    <p class="label">The idea</p>
+    <h2 id="h-idea">Most of the burden sits around the work, not in it</h2>
+    <blockquote class="thesis">
+      <p>This is for skills-based volunteering, not community volunteering, which needs hands-on coordination. In skills-based projects, most of the burden sits around the work rather than in it. My bet is that templates and AI can take most of it away. A template fixes the scope before anyone starts. AI drafts the nonprofit&rsquo;s profile from its website, briefs the volunteer before the first conversation, keeps the project on track with short check-ins, and writes the closing report for both sides. The nonprofit spends its time on decisions. The volunteer spends theirs on the work.</p>
+      <footer>Mark Bridges</footer>
+    </blockquote>
+
+    <div class="life" role="table" aria-label="Who does what at each stage of a project">
+      <div class="life-head" role="row">
+        <span role="columnheader" class="corner"></span>
+        <span role="columnheader">1. Scope</span><span role="columnheader">2. Onboard</span><span role="columnheader">3. Prepare</span><span role="columnheader">4. Deliver</span><span role="columnheader">5. Report</span>
+      </div>
+      <div class="life-row ai" role="row">
+        <span role="rowheader" class="rh">Template and AI</span>
+        <span role="cell"><b>Scope</b>The project, deliverables and hours are set before anyone starts.</span>
+        <span role="cell"><b>Onboard</b>Drafts the organisation&rsquo;s summary from its website.</span>
+        <span role="cell"><b>Prepare</b>Briefs the volunteer and lists only the open questions.</span>
+        <span role="cell"><b>Deliver</b>Short check-ins, reminders and meeting notes.</span>
+        <span role="cell"><b>Report</b>A closing report for the nonprofit and a record for the volunteer.</span>
+      </div>
+      <div class="life-row np" role="row">
+        <span role="rowheader" class="rh">Nonprofit</span>
+        <span role="cell"><b>Scope</b>Picks a project.</span>
+        <span role="cell"><b>Onboard</b>Confirms the summary. Adds documents if it likes.</span>
+        <span role="cell" class="none"><b>Prepare</b>Nothing.</span>
+        <span role="cell"><b>Deliver</b>Makes decisions in set meetings.</span>
+        <span role="cell"><b>Report</b>Confirms it. Two minutes.</span>
+      </div>
+      <div class="life-row vol" role="row">
+        <span role="rowheader" class="rh">Volunteer</span>
+        <span role="cell"><b>Scope</b>Takes a project that fits their skills.</span>
+        <span role="cell"><b>Onboard</b>Reads the confirmed summary.</span>
+        <span role="cell"><b>Prepare</b>Arrives at the first meeting already briefed.</span>
+        <span role="cell"><b>Deliver</b>Does the work and runs the meetings.</span>
+        <span role="cell"><b>Report</b>Confirms it, and keeps the credit.</span>
+      </div>
+    </div>
+    <p class="note">In this pilot I&rsquo;m the volunteer, and I do the AI steps myself with standard tools. The point is to measure how little of a nonprofit&rsquo;s time this really takes.</p>
+  </section>
+
+  <section id="demo" aria-labelledby="h-demo">
+    <p class="label">See it work</p>
+    <h2 id="h-demo">Onboarding in a few minutes, not a few meetings</h2>
+    <p class="intro">A click-through example with a made-up organisation. Nothing you type here is sent anywhere.</p>
+    <div class="demo">
+      <ol class="demo-steps" aria-label="Demo steps">
+        <li data-i="0" class="on">Share your website</li><li data-i="1">Check your summary</li><li data-i="2">Add documents</li><li data-i="3">The volunteer&rsquo;s brief</li>
+      </ol>
+      <div class="demo-panel" data-i="0">
+        <p class="label">You</p>
+        <h3>Which project, and where can we read about you?</h3>
+        <label class="fld">Project<select disabled><option>AI use policy</option></select></label>
+        <label class="fld">Your website<input type="text" value="harbourviewyoutharts.ca" readonly></label>
+        <label class="fld">Your name and role<input type="text" value="Jo Martin, Executive Director" readonly></label>
+        <button type="button" class="go next">Draft my summary</button>
+        <p class="timer">Your time so far: about 1 minute</p>
+      </div>
+      <div class="demo-panel" data-i="1" hidden>
+        <p class="label">Drafted by AI from your website and public charity listing</p>
+        <h3>Harbourview Youth Arts <span class="tag">Example</span></h3>
+        <dl class="sum">
+          <dt>Mission</dt><dd>Free after-school arts programmes for young people aged 12 to 18 in Halifax.</dd>
+          <dt>Size</dt><dd>9 staff, about 40 volunteers. Registered charity.</dd>
+          <dt>Who you serve</dt><dd>About 300 young people a year, many from low-income families.</dd>
+          <dt>Systems</dt><dd>Google Workspace, according to your site&rsquo;s sign-up form.</dd>
+          <dt>What we couldn&rsquo;t find</dt><dd>1. Which AI tools staff use now. 2. Whether any funder has rules on AI in applications.</dd>
+        </dl>
+        <div class="row"><button type="button" class="go next">Looks right</button><span class="muted small">Or correct anything in place. The volunteer only sees what you confirm.</span></div>
+        <p class="timer">Your time so far: about 4 minutes</p>
+      </div>
+      <div class="demo-panel" data-i="2" hidden>
+        <p class="label">Optional</p>
+        <h3>Anything else that would help?</h3>
+        <div class="drop">
+          <p class="file">Annual report 2025.pdf</p>
+          <p class="file">Staff handbook.docx</p>
+          <p class="muted small">Annual report, strategic plan, existing guidance. Confidential documents are visible to your volunteer only.</p>
+        </div>
+        <div class="row"><button type="button" class="go next">Continue</button><span class="muted small">Or skip it.</span></div>
+        <p class="timer">Your time so far: about 6 minutes</p>
+      </div>
+      <div class="demo-panel" data-i="3" hidden>
+        <p class="label">What the volunteer receives before the first meeting</p>
+        <h3>Brief: AI use policy for Harbourview Youth Arts</h3>
+        <dl class="sum">
+          <dt>Deliverables</dt><dd>Interim guidance in week one, the policy, a one-page staff summary.</dd>
+          <dt>Their time</dt><dd>About 3 hours over four weeks. Decision-maker: Jo Martin.</dd>
+          <dt>Watch for</dt><dd>Programmes involve minors, so photos and participant data sit in the confidential tier.</dd>
+          <dt>Kickoff agenda</dt><dd>1. Which AI tools staff use now. 2. Funder rules on AI. 3. Who owns the policy after handover.</dd>
+        </dl>
+        <p class="done">That&rsquo;s the onboarding. About 6 minutes of your time, and the first meeting starts on the questions that matter.</p>
+        <button type="button" class="link restart">Start again</button>
+      </div>
     </div>
   </section>
 
@@ -170,17 +299,6 @@ footer{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-si
         </dl>
         <div class="btns"><a class="go" href="mailto:mark@bridgesstrategy.com?subject=Pilot%3A%20Staff%20AI%20training&amp;body=Project%3A%20Staff%20AI%20training%0A%0AYour%20website%3A%0A%0AYour%20name%20and%20role%3A%0A%0AAttach%20anything%20you%20think%20would%20help%2C%20such%20as%20an%20annual%20report%2C%20strategic%20plan%20or%20existing%20AI%20guidance.%20Optional.%0A%0ARoughly%20how%20many%20staff%20would%20attend%3F%0A">Pick this project</a><a class="link" href="#scope-training">Full scope</a></div>
       </article>
-    </div>
-  </section>
-
-  <section aria-labelledby="h-how">
-    <p class="label">How it works</p>
-    <h2 id="h-how">Four steps, and who does what</h2>
-    <div class="steps">
-      <div class="step"><b>Pick</b><p class="who you">You</p><p>Choose a project and share your website.</p><p class="who vol">Volunteer</p><p>Drafts a one-page summary of your organisation, and confirms the project fits.</p></div>
-      <div class="step"><b>Prepare</b><p class="who you">You</p><p>Confirm or correct the summary, and add any documents that help. Nothing new to write.</p><p class="who vol">Volunteer</p><p>Lists only the questions still open.</p></div>
-      <div class="step"><b>Deliver</b><p class="who you">You</p><p>Attend the set meetings and make the decisions.</p><p class="who vol">Volunteer</p><p>Runs every meeting, writes the notes, drafts every document.</p></div>
-      <div class="step"><b>Close</b><p class="who you">You</p><p>Two 5-minute forms and a 15-minute call six weeks later.</p><p class="who vol">Volunteer</p><p>Hands over, names who owns it, and checks it stuck.</p></div>
     </div>
   </section>
 
@@ -264,5 +382,14 @@ footer{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-si
   <p class="contact">Mark Bridges, Bridges Strategy, Toronto &middot; <a href="mailto:mark@bridgesstrategy.com">mark@bridgesstrategy.com</a> &middot; <a href="/volunteering-concept">The idea behind this pilot</a></p>
   <footer>A pilot, not a product. Project scopes may change as I learn what works.</footer>
 </div>
+<script>
+(function(){
+  var panels=[].slice.call(document.querySelectorAll('.demo-panel')), dots=[].slice.call(document.querySelectorAll('.demo-steps li'));
+  function show(i){ panels.forEach(function(p,j){p.hidden=j!==i}); dots.forEach(function(d,j){d.classList.toggle('on',j===i)}); }
+  document.querySelectorAll('.demo .next').forEach(function(b,i){b.addEventListener('click',function(){show(i+1)})});
+  dots.forEach(function(d,i){d.addEventListener('click',function(){show(i)})});
+  var r=document.querySelector('.demo .restart'); if(r) r.addEventListener('click',function(){show(0)});
+})();
+</script>
 </body>
 </html>
